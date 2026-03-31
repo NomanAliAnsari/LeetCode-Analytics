@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noman's Leetcode Analytics</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="./leetcode-logo.png" type="image/x-icon">
+</head>
+<body>
+    
+    <div class="container "> 
+
+        <div class="content-container ">
+
+            <h1 class="main-heading">LeetCode Analytics</h1>
+
+            <form id="input-form">
+                <label for="leetcode-Username" id="input-label">Enter Leetcode Username</label>
+                <input type="text"
+                   id="leetcode-Username"
+                   name="leetcode-username"
+                   placeholder="eg. Hamza-1675"
+                    />
+                
+                <button id="search-button" class="forHover" type="button">
+                    <span class="searchText"> Search </span>
+
+                    <span class="searchCircle hidden"> <!-- hidden class to toggle hide  -->
+                        
+                    </span>
+
+                </button>
+            </form>
+            
+            <section class="analytics-section">
+
+
+                <div class="circleBox">
+                    <div class="anlaytics-circle"  id="easy-circle">
+
+                        <dl class="category-text">
+                            <dt class="numbers"></dt>
+                            <dt class="progress-text">Easy</dt>  
+                        </dl>
+                    </div>
+
+                    
+                    <div class="anlaytics-circle"  id="medium-circle">
+                        <dl class="category-text">
+                            <dt class="numbers"></dt>
+                            <dt class="progress-text">Medium</dt>   
+                        </dl>
+                    </div>
+
+                    <div class="anlaytics-circle"  id="hard-circle">
+                        <dl class="category-text">
+                            <dt class="numbers"></dt>
+                            <dt class="progress-text">Hard</dt>  
+                        </dl>
+                    </div>
+                </div>
+
+                <div class="cardBox">
+                    <span id="introText">
+                        Created & Managed by
+                        <a id="nomanLink" href="https://www.linkedin.com/in/noman-ali-ansari-72ab2b323/">Noman Ali Ansari</a>
+
+                        <figure id="logo">
+                            <img id="logoImage" src="./nomanImage.png" alt="Noman Photo">
+                        </figure>
+                    </span> 
+                </div>
+
+            </section>
+        </div>
+
+    </div>
+
+    <script src="index.js"></script>
+     <!-- <script src="test.js"></script> -->
+</body>
+</html>
